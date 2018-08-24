@@ -1,9 +1,9 @@
 Welcome to the azoio.github.io wiki!
 
-Tools 
+Demo Tools 
 
-http://app.azo.io/emogify
+[Emojify ](http://app.azo.io/emogify)
 
-http://app.azo.io/autolinks
+[Autolinks](http://app.azo.io/autolinks)
 
-http://create.azo.io/
+[Sharing cards generator ](http://create.azo.io/)
